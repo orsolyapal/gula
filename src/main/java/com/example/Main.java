@@ -24,16 +24,6 @@ public class Main {
         
     }
 
-    private static boolean isValidInput(String input) {
-        double value;
-        try {
-            value = Double.parseDouble(input);
-            return value >= 0;
-        } catch (NumberFormatException e) {
-            return false;
-        }
-    }
-
     private static double getValidInput(Scanner scanner, String prompt) {
         String inputStr;
         double value = 0;
@@ -51,6 +41,16 @@ public class Main {
             }
         } while (!validInput);
         return value;
+    }
+
+    private static boolean isValidInput(String input) {
+        double value;
+        try {
+            value = Double.parseDouble(input);
+            return value >= 0;
+        } catch (NumberFormatException e) {
+            return false;
+        }
     }
 
     private static double calculateVolume(double baseSide, double height) {
